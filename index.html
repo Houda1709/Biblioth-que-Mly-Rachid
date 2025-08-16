@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>الخزانة البلدية حي مولاي رشيد</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header>
+    <div class="hero-content">
+      <h1>الخزانة البلدية حي مولاي رشيد</h1>
+      <p>فضاء لاكتشاف المعرفة والثقافة منذ عام 1950</p>
+      <a href="#about" class="btn">اعرف أكثر</a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat">
+      <h2>000 18+</h2>
+      <p>كتاب</p>
+    </div>
+    <div class="stat">
+      <h2>1950</h2>
+      <p>منذ</p>
+    </div>
+    <div class="stat">
+      <h2>5</h2>
+      <p>أقسام</p>
+    </div>
+  </div>
+
+  <section class="about" id="about">
+    <h2>حول الخزانة</h2>
+    <p>
+      اكتشف خزانة حي مولاي رشيد، الفضاء الذي يعزز حب القراءة والتعلم الذاتي. تضم مجموعات متنوعة وخدمات مفتوحة لكل عشاق الكتب والمعرفة. انضم إلينا واستمتع بعالم من الثقافة.
+    </p>
+  </section>
+
+  <section class="services">
+    <h2>الخدمات المتوفرة</h2>
+    <div class="services-grid">
+      <div class="service">
+        <i class="service-icon">📖</i>
+        <h3>القراءة في المكان</h3>
+        <p>استفد من فضاء هادئ للقراءة والدراسة.</p>
+        <div class="service-desc">
+          يمكنك الجلوس في منطقة مخصصة هادئة حيث يمكنك قراءة الكتب والدراسة بهدوء وتركيز.
+        </div>
+      </div>
+      <div class="service">
+        <i class="service-icon">📚</i>
+        <h3>استعارة الكتب</h3>
+        <p>استعر كتبك المفضلة وخذها معك.</p>
+        <div class="service-desc">
+          تتيح لك الخزانة استعارة الكتب والاحتفاظ بها لفترة محددة قبل إرجاعها.
+        </div>
+      </div>
+      <div class="service">
+        <i class="service-icon">🎭</i>
+        <h3>أنشطة ثقافية</h3>
+        <p>شارك في ورشات وفعاليات متنوعة.</p>
+        <div class="service-desc">
+          تنظم الخزانة ورشات عمل وفعاليات ثقافية لتعزيز التفاعل والتعلم.
+        </div>
+      </div>
+      <div class="service">
+        <i class="service-icon">🌐</i>
+        <h3>الإنترنت المجاني</h3>
+        <p>استعمل فضاءنا واتصل مجاناً بالشبكة.</p>
+        <div class="service-desc">
+          يمكنك التصفح المجاني للإنترنت.
+        </div>
+      </div>
+      
+
+<!-- Fenêtre d'agrandissement -->
+<div id="imageModal" class="image-modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="modalImage">
+</div>
+
+      <div class="service">
+      <span class="icon">🖼️</span>
+      <h3>صور المكتبة</h3>
+      <div class="album">
+        <button class="prev" onclick="changeImage(-1)">&#10094;</button>
+        <img id="albumImage" src="biblio1.jpg" alt="صورة المكتبة">
+        <button class="next" onclick="changeImage(1)">&#10095;</button>
+      </div>
+    </div>
+
+   
+
+     <section id="localisation" class="localisation-section">
+        <div class="localisation-box">
+        <div class="localisation-text">
+        <div class="service">
+      <span class="icon">📍</span>
+        <h3> موقع المكتبة</h3>
+        <p>
+            تفضلوا بزيارتنا على العنوان التالي:  
+            مجمع مولاي رشيد الثقافي، الدار البيضاء
+        </p>
+    </div>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d3324.5670379349017!2d-7.5542064!3d33.5646238!3m2!1i1024!2i768!4f13.1!2m1!1scomplexe%20culturel%20hay%20moulay%20rachid!5e0!3m2!1sfr!2sma!4v1754752682953!5m2!1sfr!2sma" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+    </div>
+  </section>
+
+  <!-- Section livres avec catégories -->
+  <section class="books">
+    <h2>الكتب المتوفرة حسب الفئة</h2>
+
+    <div id="categoriesList">
+      <!-- Boutons catégories générés par JS -->
+    </div>
+
+    <input type="text" id="searchInput" placeholder="ابحث في الكتب..." />
+
+    <ul id="booksList">
+      <!-- Livres affichés ici -->
+    </ul>
+  </section>
+
+  <section class="registration-info" id="registration">
+  <h2>كيفية التسجيل</h2>
+  <ul>للتسجيل في الخزانة البلدية بحي مولاي رشيد، يرجى إحضار:    
+    <li>نسخة من البطاقة المدرسية للتلميذ أو ما يعادلها بالنسبة للطالب</li>
+    <li>نسخة من البطاقة الوطنية</li>
+    <li>صورتان شمیتان</li>
+    <li>ظرفان يحملان الطابع البريدي</li>
+    <li>ملف عادي أزرق + جذاذة بيضاء للطلبة</li>
+    <li>ملف عادي أخضر جدادة صفراء للتلاميذ</li>
+    <li>واجب التسجيل السنوي : 10 دراهم</li>
+    <li>ملحوظة :للمزيد من المعلومات المرجو الاتصال بادارة الخزانة</li>
+  </ul>
+</section>
+
+  <footer>
+    <p>© 2025 الخزانة البلدية حي مولاي رشيد - جميع الحقوق محفوظة</p>
+  </footer>
+
+ <script src="script.js"></script>
+
+</body>
+</html>
+
